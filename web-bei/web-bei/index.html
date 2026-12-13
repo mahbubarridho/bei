@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunjungan Saya ke Bursa Efek Indonesia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+<nav>
+  <strong>Catatan Investor</strong>
+  <div><a href="#cerita">Cerita</a><a href="#galeri">Foto</a><a href="#video">Video</a></div>
+</nav>
+
+<header>
+  <canvas id="chart" aria-hidden="true"></canvas>
+  <div class="hero">
+    <h1>Kunjungan ke Bursa Efek Indonesia</h1>
+    <p>Sehari melihat langsung rumahnya pasar modal Indonesia, tempat saham perusahaan diperdagangkan.</p>
+    <a class="btn" href="#galeri">Lihat dokumentasi</a>
+  </div>
+</header>
+
+<main>
+  <section id="cerita">
+    <h2>Cerita kunjungan</h2>
+    <p>Saya, <b>MUHAMMAD MAHBUB ARRIDHO</b>, berkunjung ke Gedung Bursa Efek Indonesia di Jalan Jenderal Sudirman, Jakarta, pada <b>19 NOVEMBER 2026</b>. Di sana saya mengenal lebih dekat cara kerja pasar modal dan pentingnya berinvestasi sejak dini.</p>
+    <dl>
+      <div><dt>Saham</dt><dd>Bukti kepemilikan atas sebuah perusahaan.</dd></div>
+      <div><dt>IHSG</dt><dd>Indeks yang menggambarkan pergerakan harga saham di BEI.</dd></div>
+      <div><dt>Dividen</dt><dd>Bagian laba perusahaan yang dibagikan ke pemegang saham.</dd></div>
+    </dl>
+  </section>
+
+  <section id="galeri">
+    <h2>Portofolio momen</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="video">
+    <h2>Video kunjungan</h2>
+    <video controls preload="metadata" src="video/kunjungan.mp4"></video>
+    <p class="hint">Taruh video di <code>video/kunjungan.mp4</code></p>
+  </section>
+</main>
+
+<footer>Investasi dimulai dari belajar. Dibuat oleh [Nama kamu].</footer>
+
+<dialog id="lightbox"><img alt=""><button>Tutup</button></dialog>
+<script src="script.js"></script>
+</body>
+</html>
